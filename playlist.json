@@ -35,6 +35,12 @@
       "name": "DJ Got Us Fallin' In Love - Usher ft. Pitbull",
       "src": "songs/mx28qia7.m4a",
       "art": "art/mx28qia7.jpg"
+    },
+    {
+      "id": "mx28rvxu",
+      "name": "International Love - Pitbull ft. Chris Brown",
+      "src": "songs/mx28rvxu.mp4",
+      "art": "art/mx28rvxu.jpg"
     }
   ]
 }
