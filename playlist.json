@@ -17,6 +17,12 @@
       "name": "Break Free - Ariana Grande",
       "src": "songs/mx283qyf.m4a",
       "art": "art/mx283qyf.jpg"
+    },
+    {
+      "id": "mx2878cv",
+      "name": "Moth To A Flame - Swedish House Mafia ft. The Weeknd",
+      "src": "songs/mx2878cv.m4a",
+      "art": "art/mx2878cv.jpg"
     }
   ]
 }
