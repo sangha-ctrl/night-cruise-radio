@@ -1,3 +1,10 @@
 {
-  "tracks": []
+  "tracks": [
+    {
+      "id": "mx27ufkg",
+      "name": "Run Away With Me - Carly Rae Jepsen",
+      "src": "songs/mx27ufkg.m4a",
+      "art": "art/mx27ufkg.jpg"
+    }
+  ]
 }
