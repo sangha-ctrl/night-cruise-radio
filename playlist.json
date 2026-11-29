@@ -23,6 +23,12 @@
       "name": "Moth To A Flame - Swedish House Mafia ft. The Weeknd",
       "src": "songs/mx2878cv.m4a",
       "art": "art/mx2878cv.jpg"
+    },
+    {
+      "id": "mx28ac6w",
+      "name": "After Hours - The Weeknd",
+      "src": "songs/mx28ac6w.m4a",
+      "art": "art/mx28ac6w.jpg"
     }
   ]
 }
