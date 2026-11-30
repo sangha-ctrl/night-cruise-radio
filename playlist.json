@@ -47,6 +47,12 @@
       "name": "Only Girl In The World - Rihanna",
       "src": "songs/mx35btfa.m4a",
       "art": "art/mx35btfa.jpg"
+    },
+    {
+      "id": "mx35gshu",
+      "name": "Unforgettable - French Montana ft. Swae Lee",
+      "src": "songs/mx35gshu.m4a",
+      "art": "art/mx35gshu.jpg"
     }
   ]
 }
