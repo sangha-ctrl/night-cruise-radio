@@ -59,6 +59,12 @@
       "name": "AHH YEAH - Playboi Carti",
       "src": "songs/mx35n3wn.m4a",
       "art": "art/mx35n3wn.jpg"
+    },
+    {
+      "id": "mx36jkej",
+      "name": "One More Time - Daft Punk",
+      "src": "songs/mx36jkej.m4a",
+      "art": "art/mx36jkej.jpg"
     }
   ]
 }
