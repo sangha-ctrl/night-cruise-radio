@@ -143,6 +143,12 @@
       "name": "Softcore - The Neighbourhood",
       "src": "songs/mx3c73pz.m4a",
       "art": "art/mx3c73pz.jpg"
+    },
+    {
+      "id": "mx3cedok",
+      "name": "Shut Up And Dance - Walk The Moon",
+      "src": "songs/mx3cedok.m4a",
+      "art": "art/mx3cedok.jpg"
     }
   ]
 }
