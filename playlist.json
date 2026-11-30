@@ -149,6 +149,12 @@
       "name": "Shut Up And Dance - Walk The Moon",
       "src": "songs/mx3cedok.m4a",
       "art": "art/mx3cedok.jpg"
+    },
+    {
+      "id": "mx3chk82",
+      "name": "Style - Taylor Swift",
+      "src": "songs/mx3chk82.m4a",
+      "art": "art/mx3chk82.jpg"
     }
   ]
 }
