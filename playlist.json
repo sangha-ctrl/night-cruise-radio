@@ -65,6 +65,12 @@
       "name": "One More Time - Daft Punk",
       "src": "songs/mx36jkej.m4a",
       "art": "art/mx36jkej.jpg"
+    },
+    {
+      "id": "mx36r7sz",
+      "name": "Flashing Lights - Kanye West",
+      "src": "songs/mx36r7sz.m4a",
+      "art": "art/mx36r7sz.jpg"
     }
   ]
 }
