@@ -95,6 +95,12 @@
       "name": "Love Me - Lil Wayne ft. Drake, Future",
       "src": "songs/mx3aoi11.m4a",
       "art": "art/mx3aoi11.jpg"
+    },
+    {
+      "id": "mx3arxut",
+      "name": "Cool For The Summer - Dua Lipa",
+      "src": "songs/mx3arxut.m4a",
+      "art": "art/mx3arxut.jpg"
     }
   ]
 }
