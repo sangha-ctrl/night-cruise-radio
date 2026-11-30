@@ -71,6 +71,12 @@
       "name": "Flashing Lights - Kanye West",
       "src": "songs/mx36r7sz.m4a",
       "art": "art/mx36r7sz.jpg"
+    },
+    {
+      "id": "mx36x91n",
+      "name": "Go Easy - Dua Lipa",
+      "src": "songs/mx36x91n.m4a",
+      "art": "art/mx36x91n.jpg"
     }
   ]
 }
