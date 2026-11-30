@@ -83,6 +83,12 @@
       "name": "Heartbeat - Childish Gambino",
       "src": "songs/mx3afip5.m4a",
       "art": "art/mx3afip5.jpg"
+    },
+    {
+      "id": "mx3ajss2",
+      "name": "The Hills - The Weeknd",
+      "src": "songs/mx3ajss2.m4a",
+      "art": "art/mx3ajss2.jpg"
     }
   ]
 }
