@@ -101,6 +101,12 @@
       "name": "Cool For The Summer - Dua Lipa",
       "src": "songs/mx3arxut.m4a",
       "art": "art/mx3arxut.jpg"
+    },
+    {
+      "id": "mx3az3nq",
+      "name": "The Color Violet - Tory Lanez",
+      "src": "songs/mx3az3nq.m4a",
+      "art": "art/mx3az3nq.jpg"
     }
   ]
 }
