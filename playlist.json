@@ -77,6 +77,12 @@
       "name": "Go Easy - Dua Lipa",
       "src": "songs/mx36x91n.m4a",
       "art": "art/mx36x91n.jpg"
+    },
+    {
+      "id": "mx3afip5",
+      "name": "Heartbeat - Childish Gambino",
+      "src": "songs/mx3afip5.m4a",
+      "art": "art/mx3afip5.jpg"
     }
   ]
 }
