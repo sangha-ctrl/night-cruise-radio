@@ -41,6 +41,12 @@
       "name": "Adventure Of A Lifetime - Coldplay",
       "src": "songs/mx359hz2.m4a",
       "art": "art/mx359hz2.jpg"
+    },
+    {
+      "id": "mx35btfa",
+      "name": "Only Girl In The World - Rihanna",
+      "src": "songs/mx35btfa.m4a",
+      "art": "art/mx35btfa.jpg"
     }
   ]
 }
